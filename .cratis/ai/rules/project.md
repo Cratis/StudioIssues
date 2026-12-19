@@ -1,3 +1,5 @@
+First, read the shared rules at `.cratis/ai/rules/general.md` from the repository root.
+
 # StudioIssues — project context
 
 The public issue tracker for Cratis Studio — the collaborative environment
